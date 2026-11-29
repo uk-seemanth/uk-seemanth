@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br> I'm currently working on<br>- Building projects that solve real-world problems.<br>- Exploring Python, Data Science, Machine Learning and AI.<br>- Developing AI-powered applications.<br>- Participating in hackathons and collaborative projects.<br><br>  I'm looking to collaborate on<br>- AI/ML and Deep Learning projects.<br>- AI-powered applications.<br><br> I'm currently learning<br>- Machine Learning and Deep Learning.<br>- Large Language Models (LLMs).<br><br> ⚡ Fun fact<br>- I believe the best way to learn is by building.<br>
+<br> I'm currently working on<br>- Building projects that solve real-world problems.<br>- Exploring Python, Data Science, Machine Learning and AI.<br>- Developing AI-powered applications.<br>- Participating in hackathons and collaborative projects.<br><br>  I'm looking to collaborate on<br>- AI/ML and Deep Learning projects.<br>- AI-powered applications.<br><br> I'm currently learning<br>- Machine Learning and Deep Learning.<br>- Large Language Models (LLMs).<br><br> <br>- I believe the best way to learn is by building.<br>
 
 
 
@@ -21,4 +21,4 @@
 ![](https://streak-stats.demolab.com/?user=uk-seemanth&theme=blue_navy&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=uk-seemanth&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
