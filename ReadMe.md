@@ -15,21 +15,44 @@
 
 ## 💻 Tech Stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=java,py,js&theme=dark&perline=8" alt="Languages icons">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python">
+  <img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript">
+</div>
 
-**AI / ML and Data**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikit-learn,pandas,numpy,matplotlib,plotly&theme=dark&perline=8" alt="AI/ML and Data icons">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch">
+  <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow">
+  <img src="https://skillicons.dev/icons?i=scikit-learn&theme=dark" alt="scikit-learn">
+  <img src="https://skillicons.dev/icons?i=pandas&theme=dark" alt="Pandas">
+  <img src="https://skillicons.dev/icons?i=numpy&theme=dark" alt="NumPy">
+  <img src="https://skillicons.dev/icons?i=matplotlib&theme=dark" alt="Matplotlib">
+  <img src="https://skillicons.dev/icons?i=plotly&theme=dark" alt="Plotly">
+</div>
 
-**Web and Database**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,supabase,vercel&theme=dark&perline=8" alt="Web and Database icons">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI">
+  <img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask">
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL">
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase">
+  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel">
+</div>
 
-**Tools and Design**<br>
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark&perline=8" alt="Tools icons">
-<img src="https://img.shields.io/badge/Canva-00C4CC" alt="Canva">
-<img src="https://img.shields.io/badge/Adobe-FF0000?logo=adobe&logoColor=white" alt="Adobe">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma">
+  <img src="https://skillicons.dev/icons?i=canva&theme=dark" alt="Canva">
+  <img src="https://skillicons.dev/icons?i=adobe&theme=dark" alt="Adobe">
+</div>
 
 ## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=uk-seemanth&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true&card_width=350" alt="Total commits">
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=uk-seemanth&theme=dark&background=1d1a2b&border=6a4cff&stroke=6a4cff" alt="GitHub streak">
@@ -39,7 +62,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uk-seemanth/uk-seemanth/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uk-seemanth/uk-seemanth/output/snake-light.svg">
-  <img src="https://raw.githubusercontent.com/uk-seemanth/uk-seemanth/output/snake-dark.svg" alt="Contribution snake" style="width: 100%; max-width: 650px;">
+  <img src="https://raw.githubusercontent.com/uk-seemanth/uk-seemanth/output/snake-dark.svg" alt="Contribution snake" class="snake-matrix">
 </picture>
 
 <!-- Spotify card: replace YOUR_UID, then remove these comment lines
